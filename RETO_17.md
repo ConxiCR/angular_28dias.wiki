@@ -1,3 +1,4 @@
+### Guardianes en Angular (Guards)
 https://www.youtube.com/watch?v=Fhq20zubpPc&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=18
 
 Ayudan a proteger una determinada ruta o bien para que no entren sino se está logado. Otra opción es si un usuario quiere salir de una ruta y hay datos por guardar. Hay que hacer las comprobaciones. Se pueden tener diferentes interfaces de guards.
