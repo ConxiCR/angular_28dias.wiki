@@ -1,6 +1,7 @@
+### Content Projection en Angular (proyección de contenido en Angular)
 https://www.youtube.com/watch?v=UMYuF7-CTfg&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=25
           
-https://angular.io/guide/content-projection
+[content projection Angular documentation](https://angular.io/guide/content-projection)
 
 La proyección de contenido es un patrón en el que inserta o proyecta el contenido que desea usar dentro de otro componente. Es útil para la reutilización de componentes.
   
