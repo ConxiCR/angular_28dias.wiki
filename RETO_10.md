@@ -1,3 +1,4 @@
+###  Decorador @Input
 https://www.youtube.com/watch?v=0JyLTgqGjYo&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=10
 
 Un decorador se puede adjuntar a una clase método, propiedad. Modifica el comportamiento.
