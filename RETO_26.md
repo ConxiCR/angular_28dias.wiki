@@ -1,3 +1,4 @@
+### ¿ViewChild Angular cómo funciona? 🅰️
 https://www.youtube.com/watch?v=6J5nK7PKT6U&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=27
 
 Es un decorador de propiedades que configura una consulta de vista.
