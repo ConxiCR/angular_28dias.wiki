@@ -1,3 +1,4 @@
+### Decorador @Output Angular
 https://www.youtube.com/watch?v=pycu2vAmER4&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=11
 
 - El flujo de los datos es del hijo hasta el padre
