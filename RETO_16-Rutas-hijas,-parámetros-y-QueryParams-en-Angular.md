@@ -1,15 +1,16 @@
-ETO16 Rutas hijas, parámetros y QueryParams en Angular
 https://www.youtube.com/watch?v=ZN5d9mqeSao&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=18
 
 **Página 404 Angular APP**
 
-      - creamos un nuevo componente `ng g c Pagenotfound -m app`
-        usar ruta wildcard https://angular.io/api/router/Route#wild-cards
+- creamos un nuevo componente `ng g c Pagenotfound -m app`
+
+ usar ruta wildcard https://angular.io/api/router/Route#wild-cards
+
         {path: '**', component: PagenotfoundComponent} creamos una ruta para que nos redirija a una página 404 que podemos maquetar. 
         
-        Ejemplo:
+Ejemplo:
         
-        https://freefrontend.com/html-css-404-page-templates/
+https://freefrontend.com/html-css-404-page-templates/
         
 **QueryParams Angular rutas** 
 
