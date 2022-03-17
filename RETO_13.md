@@ -1,3 +1,4 @@
+### ¿Cómo crear un pipe personalizado en Angular?
 https://www.youtube.com/watch?v=pAkG9KLrAxI&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=13
 https://angular.io/guide/pipes
 
