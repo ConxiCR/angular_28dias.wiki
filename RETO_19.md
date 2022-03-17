@@ -1,3 +1,4 @@
+### Lazy loading rutas Angular
 https://www.youtube.com/watch?v=dGqMnCUmr30&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=20
 
 EL lazy loading nos puede ayudar a mejorar el performance de la aplicación. 
