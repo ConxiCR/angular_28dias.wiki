@@ -1,3 +1,4 @@
+### ¿Qué son las directivas de atributos? ngClass, ngStyle
 https://www.youtube.com/watch?v=9ZExEHDREeQ&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=7
 
 `ngClass` permite de manera dinámica añadir o eliminar una clase de un elemento
