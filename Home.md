@@ -1,6 +1,6 @@
 # Angular28Dias
 
-Checkout the [readme page](../../README.md)
+Checkout the [readme page](../README.md)
 
 * RETO1 - Crear proyecto
 * RETO2 - Estructura carpetas
