@@ -1,5 +1,7 @@
 # Angular28Dias
 
+Checkout the [readme page](../../readme)
+
 * RETO1 - Crear proyecto
 * RETO2 - Estructura carpetas
 * RETO3 - Components
