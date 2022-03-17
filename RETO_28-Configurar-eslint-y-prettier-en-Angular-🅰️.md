@@ -11,8 +11,8 @@ El último reto trata de mostrar todas las configuraciones de ESLint y el Pretti
 * Crear fichero en el route. [Prettier configuration `.prettierrc`](#Prettier-Configuration)
 * Crear fichero en el route. [Prettier configuration `.prettierignore`](#Prettier-Ignore)
 3. Instalación extensiones [VSCode](#VSCode-extensions)
-4. Dentro del VSCode de Windows->archivo->preferencias->configuración->parte superior derecha carpeta fichero [settings.json](#Add-settings) (abrir configuración(JSon))
-5. Creación de un script. Para fijar errores de manera automática [Fix Lint en package.json](#Fix-Lint)
+4. Dentro del VSCode de Windows->archivo->preferencias->configuración->parte superior derecha carpeta fichero. Abrir configuración(JSon) [settings.json](#settings)
+5. Creación de un script. Para fijar errores de manera automática [Fix Lint en package.json](#Fix-errors)
 6. En el terminal escribimos `ng lint` y determinará si hay errores en los ficheros
   
 ![image](https://user-images.githubusercontent.com/67627523/158793995-6d10ae89-ccb8-4844-9e49-ca7a18d22b9b.png)
@@ -130,7 +130,8 @@ dbaeumer.vscode-eslint
 esbenp.prettier-vscode
 ```
 
-### Add settings following to your .vscode/settings.json file:
+### Settings
+Add settings following to your .vscode/settings.json file:
 ```
 {
   "[html]": {
@@ -152,5 +153,6 @@ esbenp.prettier-vscode
 "editor.inlineSuggest.enabled": true
 ```
 
-### Add Fix Lint and Prettier errors command in package.json
+### Fix errors
+Add Fix Lint and Prettier errors command in package.json
 `"lint:fix": "ng lint --fix"`
