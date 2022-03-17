@@ -1,4 +1,3 @@
-# Angular28Dias
 
 * RETO1 - Crear proyecto
 * RETO2 - Estructura carpetas
