@@ -9,9 +9,7 @@ https://www.youtube.com/watch?v=ZN5d9mqeSao&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl
 
         {path: '**', component: PagenotfoundComponent} creamos una ruta para que nos redirija a una página 404 que podemos maquetar. 
         
-Ejemplo:
-        
-https://freefrontend.com/html-css-404-page-templates/
+[Ejemplo de error 404](https://freefrontend.com/html-css-404-page-templates/)
         
 **QueryParams Angular rutas** 
 
