@@ -1,8 +1,9 @@
+### Formularios template driven form Angular   video2
 https://www.youtube.com/watch?v=epSVNMtG80I&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=15
 
 https://github.com/domini-code/reto-angular-formulariosSs&t=0s
 
-`Formularios Reactivos`https://www.youtube.com/watch?v=jJuE7-9T6Ss&t=0s
+[Formularios Reactivos](https://www.youtube.com/watch?v=jJuE7-9T6Ss&t=0s)
 
 Todo parte de una clase `ABSTRACTCONTROL` que tiene varias subcontrol `FormControl`con un input, `FormGroup`y el `FormArray`.
 
