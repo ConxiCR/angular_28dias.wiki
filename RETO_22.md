@@ -1,3 +1,4 @@
+### HTTP Interceptor Angular
 https://www.youtube.com/watch?v=4ci7RfV0Pwc&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=23
 
 Interceptor - intercepta una petición http y la puede modificar. Es una especie de middlewear que esta entre el servidor y nuestra aplicación de Angular. Evita que repitamos parámetros en las diferentes peticiones, como unit o appId. 
