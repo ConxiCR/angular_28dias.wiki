@@ -1,3 +1,4 @@
+### Enlace de datos bidireccional && two way data binding
 https://www.youtube.com/watch?v=EuFh5s5lYIU&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=5
 
 Enlazar una propiedad que está en .ts imprimirla o tenerla en html y modificar su valor simultáneamente
