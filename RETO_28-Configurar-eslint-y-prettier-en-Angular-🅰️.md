@@ -11,7 +11,7 @@ El último reto trata de mostrar todas las configuraciones de ESLint y el Pretti
 * Crear fichero en el route. [Prettier configuration `.prettierrc`](#Prettier-Configuration)
 * Crear fichero en el route. [Prettier configuration `.prettierignore`](#Prettier-Ignore)
 3. Instalación extensiones [VSCode](#VSCode-extensions)
-4. Dentro del VSCode de Windows->archivo->preferencias->configuración->parte superior derecha carpeta fichero settings.json(abrir configuración(JSon))[settings.json](#Add-following)
+4. Dentro del VSCode de Windows->archivo->preferencias->configuración->parte superior derecha carpeta fichero [settings.json](#Add-following) (abrir configuración(JSon))[settings.json](#Add-following)
 5. Creación de un script. Para fijar errores de manera automática [Fix Lint en package.json](#Fix-Lint)
 6. En el terminal escribimos `ng lint` y determinará si hay errores en los ficheros
   
