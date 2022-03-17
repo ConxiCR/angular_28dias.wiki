@@ -1,3 +1,4 @@
+### ¿Para sirve un Resolver en Angular?
 https://www.youtube.com/watch?v=InZ9GZSTVX4&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=19
 
 Interface que las clases pueden implementar para ser un proveedor de datos.
