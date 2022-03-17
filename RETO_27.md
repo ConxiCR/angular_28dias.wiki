@@ -1,3 +1,4 @@
+### Comunicación entre componentes en Angular con Observable 🅰️
 https://www.youtube.com/watch?v=Sr1tg_NrQFk&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=28
 
 [Article...how to share data between components in angular](https://www.danywalls.com/how-to-share-data-between-components-in-angular)
