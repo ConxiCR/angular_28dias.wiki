@@ -1,3 +1,4 @@
+### Configurar eslint y prettier en Angular 🅰️
 https://www.youtube.com/watch?v=bCkm9uxF4jY&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl4z0&index=29
 
 =>[fichero configuración](https://gist.github.com/bezael/5086db4bf7fd4655969a8da4e5ec1ab8)
