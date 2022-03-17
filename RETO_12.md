@@ -1,3 +1,4 @@
+### Mecanismo de detección de cambio Angular (Change Detection)
 https://www.youtube.com/watch?v=UTT90NU_a0A
 
 https://angular.io/api/core/ChangeDetectorRef#usage-notes
