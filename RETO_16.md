@@ -15,7 +15,7 @@ https://www.youtube.com/watch?v=ZN5d9mqeSao&list=PL_9MDdjVuFjFBed4Eor5qj1T0LLahl
 
  En `navbar.component.ts`:
         
- 1. InYectamos la clase router
+ 1. Injectamos la clase router
         constructor ( private readonly router: Router) { }
         
  2. Creamos un método que podemos acceder a la instancia del router y al método `navigate`, al que le pasamos una URL y 2o parámetro una queryParams a donde                 pasaremos un objeto.
@@ -32,7 +32,7 @@ Replicamos el enlace de Reactive para utilizar una manera diferente al `routerLi
         
 En la barra de direcciones del buscador aparece: http://localhost:4200/contact-reactive?name=Hola_Mundo
         
-¿Como lo recuperamos? 
+¿Cómo lo recuperamos? 
        
 En el componente contact-reactive.component.ts creo una propiedad "name" a donde se va a almacenar el valor que se pasa por la URL. Utilizamos una directiva              
         `ActiveRoute`
@@ -78,7 +78,7 @@ Ahora sí reconoce la ruta. ¿Cómo recuperamos el id desde la UR
 
 En el template, `contact.component.ts` creamos un id: string;
 
-                Inyectamos la interface:
+                Injectamos la interface:
                 
                 constructor(private readonly route: ActivatedRoute) { }
                         Accedemos al route params
